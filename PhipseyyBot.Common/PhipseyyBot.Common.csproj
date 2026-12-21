@@ -32,7 +32,7 @@
       <PackageReference Include="SpotifyAPI.Web.Auth" Version="7.1.1" />
       <PackageReference Include="TwitchLib.Api" Version="3.10.0-preview-e47ba7f" />
       <PackageReference Include="TwitchLib.PubSub" Version="3.2.6" />
-      <PackageReference Include="YamlDotNet" Version="15.1.2" />
+      <PackageReference Include="YamlDotNet" Version="18.1.2" />
     </ItemGroup>
 
     <ItemGroup>
